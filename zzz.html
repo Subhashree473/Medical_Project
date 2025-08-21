@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Admin Panel - Settings</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 20px;
+}
+
+.settings-container {
+    width: 60%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+h2 {
+    color: #007BFF;
+    text-align: center;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #007BFF;
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"], 
+input[type="password"] {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.settings-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="settings-container">
+        <h2>Admin Panel - Settings</h2>
+
+        <!-- Profile Settings -->
+        <section class="settings-section">
+            <h3>Profile Settings</h3>
+            <form>
+                <label for="doctorName">Full Name</label>
+                <input type="text" id="doctorName" placeholder="Enter your name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                <label for="specialization">Specialization</label>
+                <input type="text" id="specialization" placeholder="Enter your specialization">
+
+                <button type="submit">Save Changes</button>
+            </form>
+        </section>
+
+        <!-- Change Password -->
+        <section class="settings-section">
+            <h3>Change Password</h3>
+            <form>
+                <label for="currentPassword">Current Password</label>
+                <input type="password" id="currentPassword" placeholder="Enter current password">
+
+                <label for="newPassword">New Password</label>
+                <input type="password" id="newPassword" placeholder="Enter new password">
+
+                <label for="confirmPassword">Confirm New Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm new password">
+
+                <button type="submit">Update Password</button>
+            </form>
+        </section>
+
+        <!-- Notification Preferences -->
+        <section class="settings-section">
+            <h3>Notification Preferences</h3>
+            <form>
+                <label>
+                    <input type="checkbox" checked> Receive Email Notifications
+                </label>
+
+                <label>
+                    <input type="checkbox" checked> Receive SMS Alerts
+                </label>
+
+                <label>
+                    <input type="checkbox"> Receive Push Notifications
+                </label>
+
+                <button type="submit">Save Preferences</button>
+            </form>
+        </section>
+
+    </div>
+
+</body>
+</html>

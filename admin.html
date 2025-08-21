@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- <div id="admin">
+        <h3><i class="fa-solid fa-phone-volume"></i> CALL US-(+91-987654321)</h3>
+        <span id="id">
+            <i class="fa-solid fa-circle-user"></i>
+            <b id="userid"></b>
+        </span>
+    </div> -->
+    <nav>
+        <div id="nav_left">
+            <h1><i class="fa-solid fa-staff-snake"></i>MEDICS</h1>
+        </div>
+        <div id="nav_right">
+            <a href="Medical.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <!-- <button id="appointment"><img src="https://cdn.prod.website-files.com/65bb1ade509e90321a2f3fb7/65bb1ade509e90321a2f409a_header-calendar.svg" alt="">APPOINTMENT</button> -->
+            <span id="id">
+                <i class="fa-solid fa-circle-user"></i>
+                <b id="adminId"></b>
+            </span>
+        </div>
+    </nav>
+    <main>
+        <div class="sidebar">
+           <span id="span1">
+            <h1>Admin Panel</h1>
+            <h3 id="adminName"></h3>
+            <b id="adminDesignation"></b>
+           </span>
+           <span>
+            <p id="dash"><span><i class="fa-solid fa-gauge"></i></span> Dashboard</p>
+            <p id="doctor"><span><i class="fa-solid fa-calendar-days"></i></span>Doctor Schedule</p>
+            <p id="patient"><span><i class="fa-solid fa-calendar-check"></i></span>Patient Appointment</p>
+            <p id="case"><span><i class="fa-solid fa-file"></i></span>Patient Case Studies</p>
+            <p id="pres"><span><i class="fa-solid fa-file-medical"></i></span>Prescription</p>
+            <p id="dev"><span><i class="fa-solid fa-laptop"></i></span>device</p>
+            <p  id="logoutBTN"><span><i class="fa-solid fa-right-from-bracket"></i></span>logout Page</p>
+           </span>
+        </div>
+
+
+     <div id="main_right">
+          
+            <div id="main-content">
+    <h1>Dashboard</h1>
+       <div class="dashboard">
+           <div class="dashboard_details">
+               <div class="details">
+                   <h3>Department</h3>
+                   <p>8</p>
+               </div>
+               <div class="details">
+                   <h3>Doctor</h3>
+                   <p>14</p>
+               </div>
+               <div class="details">
+                   <h3>Patient</h3>
+                   <p>1</p>
+               </div>
+               <div class="details">
+                   <h3>Patient Appointment</h3>
+                   <p>3</p>
+               </div>   
+               <div class="details">
+                   <h3>Patient Case Studies</h3>
+                   <p>0</p>
+               </div> 
+               <div class="details">
+                   <h3>Patient Case Studies</h3>
+                   <p>0</p>
+               </div> 
+               <div class="details">
+                   <h3>Prescription</h3>
+                   <p>0</p>
+               </div> 
+               <div class="details">
+                   <h3>Payment</h3>
+                   <p>0</p>
+               </div>     
+           </div>
+        </div>
+     <div id="graph">
+      
+           <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41587-023-01735-6/MediaObjects/41587_2023_1735_Fig1_HTML.png" alt="">
+       
+           <img src="https://www.researchgate.net/publication/341330567/figure/fig2/AS:11431281256109171@1719509731717/Pie-chart-of-surgical-specialties-that-USIG-members-n-40-are-interested.jpg" alt="">
+    </div>
+       
+</div>
+
+           
+        <div id="container">
+            <h2>Doctor Schedule</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Doctor Name</th>
+                        <th>Specialization</th>
+                        <th>Day</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dr. Kelvin Smith</td>
+                        <td>Cardiologist</td>
+                        <td>Monday - Friday</td>
+                        <td>9:00 AM - 4:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Dr. Kate Winslot</td>
+                        <td>Neurologist</td>
+                        <td>Tuesday - Thursday</td>
+                        <td>10:00 AM - 3:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Dr. Helen Wilmore</td>
+                        <td>Dentist</td>
+                        <td>Monday, Wednesday, Friday</td>
+                        <td>8:00 AM - 2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Dr. Kristian Castle</td>
+                        <td>Gastroenterology</td>
+                        <td>Monday - Wednesday</td>
+                        <td>9:00 AM - 4:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Dr. Lisa Johnson</td>
+                        <td>Orthopedics</td>
+                        <td>Monday, Friday</td>
+                        <td>10:00 AM - 2:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Dr. Jeni Nicholson</td>
+                        <td>Gynecologist</td>
+                        <td>Tuesday, Wednesday, Sunday</td>
+                        <td>11:00 AM - 4:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    
+        
+    
+    
+
+    <div id="prescription-container">
+        <header>
+            <h1>Medical Prescription</h1>
+            <p>XYZ Hospital, New York</p>
+        </header>
+    
+        <!-- Patient & Doctor Info -->
+        <section class="info-section">
+            <div class="patient-info">
+                <h3>Patient Details</h3>
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Age:</strong> 32</p>
+                <p><strong>Gender:</strong> Male</p>
+                <p><strong>Date:</strong> February 21, 2025</p>
+            </div>
+    
+            <div class="doctor-info">
+                <h3>Doctor Details</h3>
+                <p><strong>Name:</strong> Dr. Kelvin Smith</p>
+                <p><strong>Specialization:</strong> Cardiologist</p>
+                <p><strong>Hospital:</strong> XYZ Hospital</p>
+            </div>
+        </section>
+    
+        <!-- Diagnosis & Medicines -->
+        <section class="diagnosis-section">
+            <h3>Diagnosis</h3>
+            <p>High Blood Pressure and Mild Cholesterol.</p>
+        </section>
+    
+        <section class="medicine-section">
+            <h3>Prescribed Medicines</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Medicine Name</th>
+                        <th>Dosage</th>
+                        <th>Frequency</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Atorvastatin</td>
+                        <td>10mg</td>
+                        <td>Once Daily</td>
+                        <td>30 Days</td>
+                    </tr>
+                    <tr>
+                        <td>Amlodipine</td>
+                        <td>5mg</td>
+                        <td>Twice Daily</td>
+                        <td>15 Days</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    
+        <!-- Instructions -->
+        <section class="instructions-section">
+            <h3>Instructions</h3>
+            <ul>
+                <li>Take medicine after meals.</li>
+                <li>Maintain a low-sodium diet.</li>
+                <li>Drink plenty of water.</li>
+                <li>Regular exercise is recommended.</li>
+            </ul>
+        </section>
+    
+        <footer>
+            <button onclick="window.print()">Print Prescription</button>
+        </footer>
+    </div>
+
+
+    <div id="appointment-container">
+        <h2>Appointment List</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Appointment Date</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td>32</td>
+                    <td>Male</td>
+                    
+                    <td>February 22, 2025</td>
+                    <td>10:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Mary Johnson</td>
+                    <td>45</td>
+                    <td>Female</td>
+                   
+                    <td>February 23, 2025</td>
+                    <td>2:30 PM</td>
+                </tr>
+                <tr>
+                    <td>Michael Brown</td>
+                    <td>28</td>
+                    <td>Male</td>
+                    
+                    <td>February 27, 2025</td>
+                    <td>11:15 AM</td>
+                </tr>
+                <tr>
+                    <td>Annie Marry</td>
+                    <td>40</td>
+                    <td>Female</td>
+                    
+                    <td>February 22, 2025</td>
+                    <td>3:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Emily Jackson</td>
+                    <td>35</td>
+                    <td>Female</td>
+                    
+                    <td>March 5, 2025</td>
+                    <td>9:45 AM</td>
+                </tr>
+                <tr>
+                    <td>Gastro Smith</td>
+                    <td>30</td>
+                    <td>Male</td>
+                    
+                    <td>March 2, 2025</td>
+                    <td>10:00 AM</td>
+                </tr>
+                <tr>
+                    <td>Jacky Walton</td>
+                    <td>26</td>
+                    <td>Male</td>
+                    
+                    <td>February 25, 2025</td>
+                    <td>9:30 AM</td>
+                </tr>
+                <tr>
+                    <td>Micky Brown</td>
+                    <td>20</td>
+                    <td>Male</td>
+                    
+                    <td>February 28, 2025</td>
+                    <td>10:15 AM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <div id="case-study-container">
+        <h2>Patient Case Studies</h2>
+
+        <!-- Patient Case Study 1 -->
+        <section class="patient-case">
+            <h3>Patient: John Doe</h3>
+            <p><strong>Age:</strong> 45 | <strong>Gender:</strong> Male</p>
+            <p><strong>Diagnosis Date:</strong> February 10, 2025</p>
+            
+            <h4>Medical History</h4>
+            <p>History of hypertension and diabetes. Underwent minor heart surgery in 2020.</p>
+
+            <h4>Diagnosis</h4>
+            <p>Chronic Heart Disease (CHD) with symptoms of chest pain and shortness of breath.</p>
+
+            <h4>Treatment Plan</h4>
+            <ul>
+                <li>Beta-blockers and blood thinners</li>
+                <li>Low-sodium diet</li>
+                <li>Regular ECG tests</li>
+            </ul>
+
+            <h4>Doctor's Notes</h4>
+            <p>Monitor blood pressure daily. Follow-up on March 10, 2025.</p>
+        </section>
+
+        <!-- Patient Case Study 2 -->
+        <section class="patient-case">
+            <h3>Patient: Sarah Williams</h3>
+            <p><strong>Age:</strong> 32 | <strong>Gender:</strong> Female</p>
+            <p><strong>Diagnosis Date:</strong> March 5, 2025</p>
+
+            <h4>Medical History</h4>
+            <p>History of migraines and mild anxiety. No major surgeries.</p>
+
+            <h4>Diagnosis</h4>
+            <p>Severe Migraine Disorder with visual disturbances and nausea.</p>
+
+            <h4>Treatment Plan</h4>
+            <ul>
+                <li>Prescription pain relievers</li>
+                <li>Stress management therapy</li>
+                <li>Reduced screen time</li>
+            </ul>
+
+            <h4>Doctor's Notes</h4>
+            <p>Advised to avoid caffeine and take adequate rest. Next visit: April 5, 2025.</p>
+        </section>
+
+        <!-- Patient Case Study 3 -->
+        <section class="patient-case">
+            <h3>Patient: Michael Brown</h3>
+            <p><strong>Age:</strong> 50 | <strong>Gender:</strong> Male</p>
+            <p><strong>Diagnosis Date:</strong> January 15, 2025</p>
+
+            <h4>Medical History</h4>
+            <p>Former smoker, diagnosed with mild COPD (Chronic Obstructive Pulmonary Disease).</p>
+
+            <h4>Diagnosis</h4>
+            <p>Stage 1 COPD with breathing difficulties and chronic cough.</p>
+
+            <h4>Treatment Plan</h4>
+            <ul>
+                <li>Inhaler therapy</li>
+                <li>Breathing exercises</li>
+                <li>Smoking cessation program</li>
+            </ul>
+
+            <h4>Doctor's Notes</h4>
+            <p>Encouraged to stay active with light exercise. Follow-up scheduled for March 20, 2025.</p>
+        </section>
+
+    </div>
+
+
+    <div id="settings-container">
+        <h2>Admin Panel - Settings</h2>
+
+        <!-- Profile Settings -->
+        <section class="settings-section">
+            <h3>Profile Settings</h3>
+            <form>
+                <label for="doctorName">Full Name</label>
+                <input type="text" id="doctorName" placeholder="Enter your name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                <label for="specialization">Specialization</label>
+                <input type="text" id="specialization" placeholder="Enter your specialization">
+
+                <button type="submit">Save Changes</button>
+            </form>
+        </section>
+
+        <!-- Change Password -->
+        <section class="settings-section">
+            <h3>Change Password</h3>
+            <form>
+                <label for="currentPassword">Current Password</label>
+                <input type="password" id="currentPassword" placeholder="Enter current password">
+
+                <label for="newPassword">New Password</label>
+                <input type="password" id="newPassword" placeholder="Enter new password">
+
+                <label for="confirmPassword">Confirm New Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm new password">
+
+                <button type="submit">Update Password</button>
+            </form>
+        </section>
+
+        <!-- Notification Preferences -->
+        <section class="settings-section">
+            <h3>Notification Preferences</h3>
+            <form>
+                <label>
+                    <input type="checkbox" checked> Receive Email Notifications
+                </label>
+
+                <label>
+                    <input type="checkbox" checked> Receive SMS Alerts
+                </label>
+
+                <label>
+                    <input type="checkbox"> Receive Push Notifications
+                </label>
+
+                <button type="submit">Save Preferences</button>
+            </form>
+        </section>
+
+    </div>
+
+
+</div>
+</main>
+
+    
+    <script>
+        document.getElementById("logoutBTN").addEventListener("click", ()=>{
+    if(confirm("Are you sure you want to logout?")){
+        window.location.replace("Medical.html")
+    }
+})
+
+document.addEventListener("DOMContentLoaded", function () {
+    let user = JSON.parse(localStorage.getItem("loggedInUser"));
+    if (user) {
+        document.getElementById("adminId").innerText = user.Id;
+        document.getElementById("adminName").innerText = user.name;
+        document.getElementById("adminDesignation").innerText = user.Designation;
+    } else {
+        alert("No user logged in. Redirecting to login...");
+        // window.location.href = "index.html"; // Redirect if not logged in
+    }
+});
+
+    let main_content = document.getElementById("main-content")
+    let container = document.getElementById("container")
+    let prescription = document.getElementById("prescription-container")
+    let appointment = document.getElementById("appointment-container")
+    let case_study = document.getElementById("case-study-container")
+    let settings_container = document.getElementById("settings-container")
+
+    let dash = document.getElementById("dash")
+    let doctor = document.getElementById("doctor")
+    let patient = document.getElementById("patient")
+    let cases = document.getElementById("case")
+    let pres = document.getElementById("pres")
+    let dev = document.getElementById("dev")
+
+    main_content.style.display ="grid"
+    container.style.display ="none"
+    prescription.style.display ="none"
+    appointment.style.display ="none"
+    case_study.style.display ="none"
+    settings_container.style.display ="none"
+
+    dash.addEventListener("click", ()=>{
+        main_content.style.display ="grid"
+    container.style.display ="none"
+    prescription.style.display ="none"
+    appointment.style.display ="none"
+    case_study.style.display ="none"
+    settings_container.style.display ="none"
+    })
+
+    doctor.addEventListener("click", ()=>{
+        main_content.style.display ="none"
+    container.style.display ="grid"
+    prescription.style.display ="none"
+    appointment.style.display ="none"
+    case_study.style.display ="none"
+    settings_container.style.display ="none"
+    })
+
+    patient.addEventListener("click", ()=>{
+        main_content.style.display ="none"
+    container.style.display ="none"
+    prescription.style.display ="none"
+    appointment.style.display ="grid"
+    case_study.style.display ="none"
+    settings_container.style.display ="none"
+    })
+
+    cases.addEventListener("click", ()=>{
+        main_content.style.display ="none"
+    container.style.display ="none"
+    prescription.style.display ="none"
+    appointment.style.display ="none"
+    case_study.style.display ="grid"
+    settings_container.style.display ="none"
+    })
+
+    pres.addEventListener("click", ()=>{
+        main_content.style.display ="none"
+    container.style.display ="none"
+    prescription.style.display ="grid"
+    appointment.style.display ="none"
+    case_study.style.display ="none"
+    settings_container.style.display ="none"
+    })
+
+    dev.addEventListener("click", ()=>{
+        main_content.style.display ="none"
+    container.style.display ="none"
+    prescription.style.display ="none"
+    appointment.style.display ="none"
+    case_study.style.display ="none"
+    settings_container.style.display ="grid"
+    })
+
+    </script>
+   
+</body>
+</html>

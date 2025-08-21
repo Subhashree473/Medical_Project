@@ -1,0 +1,696 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, sans-serif; */
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* header {
+    background-color: #005f8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 24px;
+} */
+
+nav {
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #ededed;
+    box-shadow: 0px 0px 10px grey;
+}
+
+#nav_left h1 {
+    width: 30%;
+    font-size: 24px;
+    color: #00ADB5;
+    display: flex;
+    gap: 6%;
+}
+
+#nav_right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 18px;
+}
+
+#nav_right a {
+    text-decoration: none;
+    color: #333;
+    
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#nav_right a:hover {
+    color: #00ADB5;
+}
+
+#nav_right button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #00ADB5;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: flex;
+    gap: 4%;
+    align-items: center;
+    font-size: 14px;
+}
+/* #nav_right button:last-child{
+    padding: 5px 20px;
+    font-size: 13px;
+}
+#nav_right a{
+    display: flex;
+} */
+
+#nav_right button:hover {
+    background-color: #005f8a;
+    color: whitesmoke;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+#cont{
+    width: 100%;
+    height: 85vh;
+    background-image: url("https://www.sixsigmahospital.com/wp-content/uploads/2024/02/young-male-psysician-with-patient-measuring-blood-pressure-3-1024x683.webp");
+    background-color: #90c0d0;
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-repeat: none;
+    color: #f4f4f4;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   gap: 5%;
+}
+#cont i{
+    font-size: 14px;
+}
+#cont button{
+    width: 15%;
+    display: grid;
+    place-self: center;
+}
+
+#cont h1{
+    font-size: 50px;
+}
+#serv {
+    height: 20vh;
+    text-align: center;
+    color: #005f8a;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+}
+#serv h1{
+    font-size: 28px;
+}
+#serv p{
+    font-size: 17px;
+}
+main {
+    background-color: #005f8a;
+    padding: 40px 0;
+}
+
+
+#department1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.department-box {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4%;
+}
+
+.department-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.department-box img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-top: 5px;
+}
+
+.department-box i {
+    color: #008cba;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #008cba;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+p {
+    color: rgba(0, 0, 0, 0.414);
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+button {
+    background-color:  #005f8a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #005f8a;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    #department {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+#quality{
+    height: 80vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 45% 45%;
+    grid-template-rows: 90%;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    /* gap: 5%; */
+    background-color: #eff2f7;
+
+}
+
+.quality_left img{
+    height: 80%;
+    width: 80%;
+    border-radius: 20px;
+}
+
+.quality_right{
+    width: 90%;
+    background-color: #eff2f7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: baseline;
+    align-content: center;
+    gap: 20px;
+}
+
+
+.quality_right button{
+    height: 35px;
+    width: 300px;
+    background-color: #005f8a;
+
+}
+
+
+#care{
+    width: 100%;
+    height: 55vh;
+    background-color: #005f8a;
+    color: #eff2f7;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    justify-items:center;
+    gap: 6%;
+}
+.med_care{
+    height: 100%;
+    width: 28%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+}
+.med_care img{
+    height: 100%;
+    width: 22%;
+}
+.med_care p{
+    color: #eff2f7;
+}
+
+#container1{
+    width: 100%;
+    height: 110vh;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-template-rows: 50% 50%;
+    align-content: center;
+    justify-content: center;
+   column-gap: 2%;
+}
+
+.item{
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+     background-color: #eff2f7;
+}
+
+.item img{
+    height: 100%;
+    width: 100%;
+}
+#image{
+    height: 80%;
+    width: 40%;
+    
+}
+#img{
+    width: 100%;
+    height: 100%;
+}
+.a{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 80%;
+    grid-template-rows: 40% 15% 30%;
+    justify-content: center;
+}
+.a img{
+    height: 100%;
+    width: 40%;
+}
+.quality_right button{
+    width: 30%;
+    font-size: 15px;
+}
+
+footer{
+    height: 60vh;
+    width: 100%;
+    background-color: #005f8a;
+    display: grid;
+    grid-template-columns: 20% 15% 20% 24%;
+    grid-template-rows: 90%;
+    place-content: center;
+    gap: 5%;
+}
+.item1 h1 i{
+    color:#008cba;
+}
+.item1{
+    height: 80%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 6%;
+    justify-content: center;
+}
+#logo{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    gap: 5%;
+    
+}
+.item1 h1{
+    color: white;
+    display: flex;
+    gap: 3%;
+}
+#logo span{
+    height: 70%;
+    width: 20%;
+    border-radius: 50%;
+    border: 2px solid #008cba;
+    color: white;
+    font-size: 17px;
+    display: grid;
+    place-content: center;
+}
+.item2, .item3{
+    height: 80%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    /* align-items: center; */
+    justify-content: center;
+}
+.item2 h1, .item3 h1, .item4 h1{
+    color: white;
+}
+.link{
+    height: 65%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 9%;
+    /* align-items: center; */
+    justify-content: center;
+}
+.link a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.link span{
+    display: flex;
+    color: white;
+    gap: 5%;
+    font-size: 15px;
+}
+.item4{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 9%;
+    justify-content: center;
+}
+.item4 button{
+    width: 75%;
+    display: flex;
+    gap: 3%;
+    align-items: center;
+}
+.item4 button:hover{
+    border: 2px solid #008cba;
+}
+footer p{
+    color: white;
+    font-size: 14px;
+}
+footer button{
+    background-color: #008cba;
+}
+
+
+body{
+    position: relative;
+}
+
+#form_container{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.635);
+    backdrop-filter: blur(3px);
+    display: grid;
+    grid-template-columns: 45%;
+    grid-template-rows: 97%;
+    justify-content: center;
+    align-content: center;
+    display: none;
+}
+#container{
+    height: max-content;
+    width: 100%;
+    background-color: white;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: none;
+   }
+   /* #remove_form{
+       position: absolute;
+       color: red;
+       background-color: white;
+       font-size: 27px;
+       border-radius: 50%;
+       right: -3px;
+       top: -5px;
+       cursor: pointer;
+   } */
+
+   /* #container {
+    height: max-content;
+    max-width: 500px;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+} */
+label {
+    font-weight: bold;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+#department{
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding: 9px;
+   margin-left: 0;
+}
+#container button {
+    background-color:#008cba;
+    color: white;
+    padding: 10px;
+    margin-bottom: 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: grid;
+    place-self: center;
+}
+#container button:hover {
+    background-color:#005f8a;
+}
+#container h2{
+    text-align: center;
+    color: #014667;
+}
+#show{
+    /* display: none; */
+    display: flex;
+    gap: 5%;
+}
+#form_container1{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.635);
+    backdrop-filter: blur(3px);
+    display: grid;
+    grid-template-columns: 40%;
+    grid-template-rows: 97%;
+    justify-content: center;
+    align-content: center;
+    display: none;
+}
+#login_form{
+ height: 60vh;
+ width: 90%;
+ background-color: white;
+ position: relative;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 10%;
+ color: black;
+ padding: 20px 30px;
+ border-radius: 20px;
+ display: none;
+}
+.remove_form{
+    position: absolute;
+    color: red;
+    background-color: white;
+    font-size: 25px;
+    border-radius: 50%;
+    right: -3px;
+    top: -3px;
+    cursor: pointer;
+}
+#login span:last-child{
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+#login p{
+    color: rgb(116, 116, 116);
+}
+#login{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+}
+#login span{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 8%;
+}
+#login input{
+    height: 60%;
+}
+#login button, #signup button, #login_admin button{
+    height: 17%;
+    width: 40%;
+    background-color: orangered;
+    border: none;
+    color: white;
+    font-size: 15px;
+    display: grid;
+    place-self: center;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+#login span:last-child, #signup span:last-child, #login_admin span:last-child{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2%;
+}
+#login #ipw, #login_admin #apw{
+  height: 65%;
+  background-color: white;
+  border: 1px solid rgb(123, 123, 123);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  /* gap: 67%; */
+}
+.showpw{
+    color: rgb(65, 65, 65);
+    cursor: pointer;
+}
+#ipw input, #apw input{
+    width: 93%;
+    border: none;
+    outline: none;
+}
+
+#pw input, #cpw input{
+   
+    width: 93%;
+    display: flex;
+    align-self: center;
+    border: none;
+    outline: none;
+}
+
+::placeholder{
+    padding-left: 5px;
+}
+
+#signup_form{
+    height: 90vh;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: none;
+   }
+   #signup{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+
+   }
+   #signup span{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 3%;
+}
+#signup input{
+    height: 100%;
+}
+
+#signup #pw, #signup #cpw{
+    height: 55%;
+  background-color: white;
+  border: 1px solid rgb(123, 123, 123);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  /* gap: 63%; */
+}
+
+#signup span:last-child{
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+#signup p{
+    color: rgb(66, 65, 65);
+}
+#signup button{
+    height: 10%;
+    margin: 0;
+}

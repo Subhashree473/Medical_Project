@@ -1,0 +1,1248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#admin{
+    height: 10vh;
+    width: 100%;
+    display: grid;
+   grid-template-columns: 20% 20%;
+   grid-template-rows: 80%;
+   place-content: center;
+   align-items: center;
+    background-color: #005f8a;
+    color: white;
+    gap: 55%;
+    align-items: center;
+}
+
+#id{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    gap: 5%;
+    justify-content: end;
+    align-items: center;
+}
+#show{
+    display: flex;
+    align-items: center;
+}
+#show button:hover{
+    border: 2px solid #00ADB5;
+}
+
+#admin i{
+    color: white;
+    font-size: 20px;
+}
+
+/* Navigation */
+nav {
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #ededed;
+    box-shadow: 0px 0px 10px grey;
+}
+
+#nav_left h1 {
+    width: 30%;
+    font-size: 24px;
+    color: #00ADB5;
+    display: flex;
+    gap: 6%;
+}
+
+#nav_right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 18px;
+}
+
+#nav_right a {
+    text-decoration: none;
+    color: #333;
+    
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+#nav_right a:hover {
+    color: #00ADB5;
+}
+
+#nav_right button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #00ADB5;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: flex;
+    gap: 4%;
+    align-items: center;
+    font-size: 14px;
+}
+/* #nav_right button:last-child{
+    padding: 5px 20px;
+    font-size: 13px;
+}
+#nav_right a{
+    display: flex;
+} */
+
+#nav_right button:hover {
+    background-color: #005f8a;
+    color: whitesmoke;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+/* Hero Section */
+/* main {
+    height: 100vh;
+    width: 100vw;
+    background: url('https://gov-web-sing.s3.ap-southeast-1.amazonaws.com/uploads/2023/1/Wordpress-featured-images-48-1672795987342.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    padding: 20px;
+}
+
+.main h1 {
+    left: 0;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.main p {
+    font-size: 18px;
+    width: 50%;
+    line-height: 1.5;
+    color: #333;
+} */
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-image: url(doctor\ page.jpg);
+    background-size: cover;
+    background-repeat: none;
+    /* background-color: #00ADB5; */
+    /* box-shadow: 20px 20px 10px gray; */
+    animation: slider 10s linear infinite;
+    display: flex;
+    background-blend-mode: multiply;
+}
+
+.main{
+    height: 100vh;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(to right, rgb(83, 172, 210) , rgba(255, 255, 255, 0.002) );
+    /* left: 5%; */
+    /* padding-left: 5%; */
+    /* align-items: center; */
+    text-align: center;
+    font-size: xx-large;
+    color: white;
+    /* top: 30px; */
+}
+.main button{
+    height: 9%;
+    width: 40%;
+    font-size: 13px;
+    display: grid;
+    place-content: center;
+    place-self: center;
+    padding: 0;
+    font-weight: bold;
+}
+.main h1{
+    height: 20%;
+    width: 100%;
+    padding-left: 3%;
+}
+.main p{
+    font-size: large;
+    text-align: center;
+    color: white;
+    padding-left: 3%;
+}
+
+
+/* Container Section */
+#container1 {
+    height: 80vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.cont_1 {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.cont_1 span{
+    height: 33%;
+    width: 30%;
+    border-radius: 50%;
+     display: flex;
+     align-items: center;
+    padding-left: 10%;
+    background-color: #008cba;
+}
+.cont_1 span:nth-child(1), .cont_1 span:nth-child(4){
+    padding-left: 9%;
+    box-sizing: border-box;
+}
+.cont_1 i{
+    font-size: 40px;
+    color: white;
+}
+
+.cont_1 h1 {
+    color: #00ADB5;
+    margin-bottom: 10px;
+}
+
+.cont_1 p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+    word-spacing: 5px;
+}
+
+.cont_1 a {
+    color:#005f8a;
+    font-weight: bold;
+    text-decoration: none;
+}
+#what_we{
+    height: 35vh;
+    width: 100%;
+    text-align: center;
+    gap: 5%;
+}
+/* What We Do Section */
+#what_do {
+    height: 50vh;
+    text-align: center;
+    padding: 50px;
+    background: url('https://preview.uideck.com/items/medic/assets/img/we-do/graph-img.svg') no-repeat center center/cover;
+
+    color: #00ADB5;
+    position: relative;
+}
+
+#what_we h3 {
+    font-size: 25px;
+}
+
+#what_we h1 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+#what_we p {
+    font-size: 16px;
+    color: rgb(82, 82, 82);
+}
+
+/* What We Provide */
+#do {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px;
+}
+
+.do_1 {
+    text-align: center;
+    width: 200px;
+}
+
+.img {
+    height: 80px;
+    width: 80px;
+    display: block;
+    margin: 0 auto 15px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 4px solid #00ADB5;
+}
+
+/* Image Assignments */
+.do_img1 {
+    background-image: url('https://www.freeiconspng.com/thumbs/doctor-logo/doctor-pediatrician-icon-round-dr-logo-7.png');
+}
+
+.do_img2 {
+    background-image: url('https://banner2.cleanpng.com/20190615/czi/kisspng-clip-art-physician-medicine-doctors-visit-health-1713886542828.webp');
+}
+
+.do_img3 {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_upSBdi-mXsr0gRDTH-Cooiu7Zjr_mXS8PqDp-tM04Fy0ah9My7iv4cnbyPnVWGHu3lE&usqp=CAU');
+}
+
+.do_img4 {
+    background-image: url('https://w7.pngwing.com/pngs/108/279/png-transparent-blue-capsule-computer-icons-font-awesome-tablet-pharma-electronics-logo-pharmaceutical-drug-thumbnail.png');
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    #nav_right {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    main {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .main p {
+        width: 90%;
+    }
+
+    #container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    #do {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .do_1 {
+        width: 100%;
+    }
+}
+
+/* #about{
+    height: 100vh;
+    width: 100vw;
+} */
+
+#About {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    background-color: white;
+    max-width: 1200px;
+    margin: 50px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+#about_left img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+#about_right {
+    flex: 1;
+    padding: 20px;
+}
+
+#about_right p {
+    color: #008cba;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#about_right h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#about_right h4 {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
+
+#about_book {
+    margin-top: 20px;
+    /* background-color: darkblue;
+    color: white; */
+}
+
+.book {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.book span {
+    color: #008cba;
+    margin-right: 10px;
+}
+
+#about_book button {
+    background-color: #008cba;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #005f8a;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    #About {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #about_left img {
+        max-width: 100%;
+    }
+}
+
+#service {
+    width: 100%;
+    height: 45vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-width: 1200px;
+    margin: 50px auto;
+    background-image: url(https://vilmate.com/wp-content/uploads/2018/08/Medical_Website_Development-1.jpg);
+    background-repeat: none;
+    background-size: cover;
+}
+
+#serv_left {
+    flex: 1;
+    padding: 20px;
+    gap: 8%;
+}
+
+#serv_img {
+    font-size: 27px;
+    color:#008cba;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#serv_left h1 {
+    font-size: 32px;
+    color: white;
+}
+
+#serv_right {
+    flex: 1;
+    height: 30%;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#serv_right button{
+    height: 90%;
+    width: 45%;
+    font-weight: bold;
+}
+
+button {
+    background-color: #008cba;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.3s ease, background-color 0.3s;
+}
+
+button:hover {
+    background-color: #005f8a;
+    transform: scale(1.1);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#service {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    #service {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+}
+
+
+#department {
+    /* height: 100vh; */
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-rows: max-content;
+    gap: 65px;
+    column-gap: 20px;
+    place-content: center;
+    /* justify-content: center; */
+    padding: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    left: 5%;
+    /* color: black; */
+}
+
+.depart{
+    height: max-content;
+    background-color: white;
+    /* color: #005f8a; */
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-content: center;
+    gap: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.372);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 1s ease-in-out;
+    position: relative;
+}
+.head{
+    height: 30vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+}
+.head p{
+    color: black;
+}
+.head span{
+    display: flex; 
+    gap: 3px; 
+}
+.head h2{
+    font-size: 30px;
+}
+.depart span{
+    height: 25%;
+    width: 22%;
+    background-color: #005f8a;
+    border-radius: 50%;
+    position: absolute;
+    font-size: 25px;
+    color: white;
+    display: grid;
+    place-content: center;
+    left: 40%;
+    top: -10%;
+}
+.depart p{
+    color: rgba(0, 0, 0, 0.678);
+    font-size: 14px;
+    word-spacing: 5px;
+}
+
+
+.depart:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+    /* background-image: url('https://www.shutterstock.com/image-photo/medical-worker-plus-icon-represents-600nw-2474393153.jpg'); */
+    background-repeat: none;
+    background-size: cover;
+    border: 3px solid #008cba;
+    /* color: black; */
+}
+
+.depart h3 {
+    color: #008cba;
+    margin-top: 40px;
+    font-size: 25px;
+}
+.depart button{
+    width: 40%;
+    display: grid;
+    place-content: center;
+    place-self: center;
+}
+
+p {
+    /* color: #666; */
+    color: black;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #008cba;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.depart i{
+    color:white;
+    font-size: 30px;
+}
+
+button:hover {
+    background-color: #005f8a;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #department {
+        grid-template-columns: 1fr;
+    }
+}
+
+#socialmedia {
+    height: 40vh;
+    width: 100%;
+    background-color: #005f8a;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.social_img1 {
+    height: 60px;
+    width: 60px;
+    background-color: #008cba;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.social_img1 img {
+    width: 40px;
+    height: 40px;
+}
+
+.social:hover .social_img1 {
+    transform: scale(1.2);
+}
+
+h2 {
+    margin: 5px 0;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+    color: #dcdcdc;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #socialmedia {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 0;
+    }
+    .social {
+        margin-bottom: 20px;
+    }
+}
+
+#blog{
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+}
+#btm{
+    height: 90vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    grid-template-rows: 90%;
+    gap: 2%;
+    place-content: center;
+}
+.doct{
+  height: 100%;
+  width: 95%;
+  box-shadow: 0px 0px 5px rgb(147, 147, 147);
+  display: grid;
+  grid-template-columns: 90%;
+  grid-template-rows: 45% 10% 15% 10% 10%;
+  place-content: center;
+  place-self: center;
+}
+.doct>button{
+    width: 40%;
+    height: 90%;
+    border-radius: 40px 40px;
+    background-color: white;
+    color: #008cba;
+    border: 2px solid #008cba;
+}
+.doct>button a{
+    text-decoration: none;
+    font-size: 13px;
+    color: #008cba;
+}
+.doct>p{
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+.doct button:last-child{
+    display: grid;
+    place-content: center;
+    place-self: center;
+    background-color: #00ADB5;
+    border: none;
+}
+.doct button:last-child a{
+    color: white;
+  
+}
+.icon{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    gap: 9%;
+}
+.icon span{
+    height: 70%;
+    width: 45%;
+    display: flex;
+    gap:2%;
+    align-items: center;
+}
+.icon span p{
+    color: rgb(120, 120, 120);
+    font-size: 13px;
+}
+.image{
+    height: 90%;
+    width: 100%;
+    border-radius: 5px;
+    display: grid;
+    justify-self: center;
+}
+
+footer{
+    height: 60vh;
+    width: 100%;
+    background-color: #005f8a;
+    display: grid;
+    grid-template-columns: 20% 15% 20% 24%;
+    grid-template-rows: 90%;
+    place-content: center;
+    gap: 5%;
+}
+.item1 h1 i{
+    color:#008cba;
+}
+.item1{
+    height: 80%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 6%;
+    justify-content: center;
+}
+#logo{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    gap: 5%;
+    
+}
+.item1 h1{
+    color: white;
+    display: flex;
+    gap: 3%;
+}
+#logo span{
+    height: 70%;
+    width: 20%;
+    border-radius: 50%;
+    border: 2px solid #008cba;
+    color: white;
+    font-size: 17px;
+    display: grid;
+    place-content: center;
+}
+.item2, .item3{
+    height: 80%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    /* align-items: center; */
+    justify-content: center;
+}
+.item2 h1, .item3 h1, .item4 h1{
+    color: white;
+}
+.link{
+    height: 65%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 9%;
+    /* align-items: center; */
+    justify-content: center;
+}
+.link a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.link span{
+    display: flex;
+    color: white;
+    gap: 5%;
+    font-size: 15px;
+}
+.item4{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 9%;
+    justify-content: center;
+}
+.item4 button{
+    width: 75%;
+    display: flex;
+    gap: 3%;
+    align-items: center;
+}
+.item4 button:hover{
+    border: 2px solid #008cba;
+}
+body{
+    position: relative;
+}
+
+#form_container{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.635);
+    backdrop-filter: blur(3px);
+    display: grid;
+    grid-template-columns: 45%;
+    grid-template-rows: 97%;
+    justify-content: center;
+    align-content: center;
+    display: none;
+}
+#container{
+    height: max-content;
+    width: 100%;
+    background-color: white;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: none;
+   }
+   /* #remove_form{
+       position: absolute;
+       color: red;
+       background-color: white;
+       font-size: 27px;
+       border-radius: 50%;
+       right: -3px;
+       top: -5px;
+       cursor: pointer;
+   } */
+
+   /* #container {
+    height: max-content;
+    max-width: 500px;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+} */
+label {
+    font-weight: bold;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+#department{
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding: 9px;
+   margin-left: 0;
+}
+#container button {
+    background-color:#008cba;
+    color: white;
+    padding: 10px;
+    margin-bottom: 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: grid;
+    place-self: center;
+}
+#container button:hover {
+    background-color:#005f8a;
+}
+#container h2{
+    text-align: center;
+    color: #014667;
+}
+#show{
+    /* display: none; */
+    display: flex;
+    gap: 5%;
+}
+#form_container1{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.635);
+    backdrop-filter: blur(3px);
+    display: grid;
+    grid-template-columns: 40%;
+    grid-template-rows: 97%;
+    justify-content: center;
+    align-content: center;
+    display: none;
+}
+#login_form{
+ height: 60vh;
+ width: 90%;
+ background-color: white;
+ position: relative;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 10%;
+ color: black;
+ padding: 20px 30px;
+ border-radius: 20px;
+ display: none;
+}
+.remove_form{
+    position: absolute;
+    color: red;
+    background-color: white;
+    font-size: 25px;
+    border-radius: 50%;
+    right: -3px;
+    top: -3px;
+    cursor: pointer;
+}
+#login span:last-child{
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+#login p{
+    color: rgb(116, 116, 116);
+}
+#login{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+}
+#login span{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 8%;
+}
+#login input{
+    height: 60%;
+}
+#login button, #signup button, #login_admin button{
+    height: 17%;
+    width: 40%;
+    background-color: orangered;
+    border: none;
+    color: white;
+    font-size: 15px;
+    display: grid;
+    place-self: center;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+#login span:last-child, #signup span:last-child, #login_admin span:last-child{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2%;
+}
+#login #ipw, #login_admin #apw{
+  height: 65%;
+  background-color: white;
+  border: 1px solid rgb(123, 123, 123);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  /* gap: 67%; */
+}
+.showpw{
+    color: rgb(65, 65, 65);
+    cursor: pointer;
+}
+#ipw input, #apw input{
+    width: 93%;
+    border: none;
+    outline: none;
+}
+
+#pw input, #cpw input{
+   
+    width: 93%;
+    display: flex;
+    align-self: center;
+    border: none;
+    outline: none;
+}
+
+::placeholder{
+    padding-left: 5px;
+}
+
+#signup_form{
+    height: 90vh;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: none;
+   }
+   #signup{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+
+   }
+   #signup span{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 3%;
+}
+#signup input{
+    height: 100%;
+}
+
+#signup #pw, #signup #cpw{
+    height: 55%;
+  background-color: white;
+  border: 1px solid rgb(123, 123, 123);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  /* gap: 63%; */
+}
+
+#signup span:last-child{
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+#signup p{
+    color: rgb(66, 65, 65);
+}
+#signup button{
+    height: 10%;
+    margin: 0;
+}
+
+#form_container2{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.635);
+    backdrop-filter: blur(3px);
+    display: grid;
+    grid-template-columns: 40%;
+    grid-template-rows: 97%;
+    justify-content: center;
+    align-content: center;
+    display: none;
+}
+#admin_login{
+ height: 60vh;
+ width: 90%;
+ background-color: white;
+ position: relative;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 10%;
+ color: black;
+ padding: 20px 30px;
+ border-radius: 20px;
+ display: none;
+}
+#login_admin span:last-child{
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+#login_admin p{
+    color: rgb(116, 116, 116);
+}
+#login_admin{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+}
+#login_admin span{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 8%;
+}
+#login_admin input{
+    height: 60%;
+}
